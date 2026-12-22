@@ -154,7 +154,7 @@ export default function CollectionsConsole() {
       {
         time: new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" }),
         account: "Batch run",
-        action: "AI reviewed overdue queue",
+        action: "Demo rules applied to overdue queue",
         actor: "Workflow simulator",
         outcome: "Scores updated, dispute routed, low-touch reminder prepared"
       },
@@ -166,10 +166,10 @@ export default function CollectionsConsole() {
     <main className="appShell">
       <section className="topbar" aria-label="Workspace summary">
         <div>
-          <p className="eyebrow">AgentCollect-style demo</p>
-          <h1>AI Collections &amp; Back-office Automation Console</h1>
+          <p className="eyebrow">Interface demo, invented data, no AI model</p>
+          <h1>Collections &amp; Back-office Console</h1>
           <p className="subtitle">
-            A human-reviewed workflow for overdue B2B accounts: AI drafts, reason codes, approval
+            A human-reviewed workflow for overdue B2B accounts: prewritten drafts, reason codes, approval
             queue and audit trail.
           </p>
         </div>
@@ -290,7 +290,7 @@ export default function CollectionsConsole() {
           <div className="reasonBox">
             <div className="reasonHeader">
               <Sparkles size={18} aria-hidden="true" />
-              <strong>AI recommendation</strong>
+              <strong>Suggested action (prewritten)</strong>
             </div>
             <p>{selected.suggestedAction ?? "—"}</p>
             <small>Reason code: {selected.reason}</small>

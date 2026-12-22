@@ -1,4 +1,4 @@
-# AI Collections & Back-office Automation Console
+# Collections & Back-office Console
 
 [![CI](https://github.com/Daniel5569/ai-collections-console/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/ai-collections-console/actions/workflows/ci.yml)
 
@@ -11,7 +11,7 @@
 
 An interface demo for overdue B2B accounts: a queue sorted by risk, a suggested next step for each account, an approval button, and a log of the actions.
 
-> **What it is today:** a screen with invented data. **No AI model is used:** the suggestions, risk levels, scores and draft texts are written by hand in `lib/demoData.ts`, even where the screen says "AI". Nothing is sent to anyone, and approvals and log are lost when the page is reloaded.
+> **What it is today:** a screen with invented data. **No AI model is used:** the suggestions, risk levels, scores and draft texts are written by hand in `lib/demoData.ts`. Nothing is sent to anyone, and approvals and log are lost when the page is reloaded.
 
 ## What It Shows
 
