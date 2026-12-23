@@ -22,7 +22,7 @@ const accounts: Account[] = seedAccountState([
     recoveryScore: 80,
     recoveryLikelihood: 0.8,
     reason: "First reminder",
-    owner: "AI agent"
+    owner: "Queue 01"
   },
   {
     id: "AC-1088",
@@ -35,7 +35,7 @@ const accounts: Account[] = seedAccountState([
     recoveryScore: 58,
     recoveryLikelihood: 0.47,
     reason: "Dispute mentioned",
-    owner: "AI agent"
+    owner: "Queue 01"
   },
   {
     id: "AC-1214",
@@ -48,7 +48,7 @@ const accounts: Account[] = seedAccountState([
     recoveryScore: 69,
     recoveryLikelihood: 0.61,
     reason: "Split requested",
-    owner: "AI agent"
+    owner: "Queue 01"
   }
 ]);
 

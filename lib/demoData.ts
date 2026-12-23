@@ -18,7 +18,7 @@ export const accounts: Account[] = [
     draft:
       "Hi Northstar team, I am following up on invoice INV-1027 for $18,420, now 47 days past due. Could you confirm the right AP owner and whether a two-step payment plan would help close this this week?",
     nextStep: "Human approve first reminder",
-    owner: "AI agent 04"
+    owner: "Queue 04"
   },
   {
     id: "AC-1088",
@@ -37,7 +37,7 @@ export const accounts: Account[] = [
     draft:
       "Call opener: I am calling about invoice INV-1088. I see there may be a dispute, so I want to understand the exact reason before anyone escalates this further.",
     nextStep: "Approve call script",
-    owner: "AI agent 11"
+    owner: "Queue 11"
   },
   {
     id: "AC-1140",
@@ -56,7 +56,7 @@ export const accounts: Account[] = [
     draft:
       "Hi BrightOps team, quick reminder on invoice INV-1140 for $7,600. Here is the statement and payment link. If anything is blocking approval, reply here and I will route it to the right team.",
     nextStep: "Auto-send eligible",
-    owner: "AI agent 02"
+    owner: "Queue 02"
   },
   {
     id: "AC-1181",
@@ -75,7 +75,7 @@ export const accounts: Account[] = [
     draft:
       "Escalation note: account has no verified response across email and phone. Evidence packet includes invoice, statement, contact attempts and customer notes. Human finance approval required.",
     nextStep: "Finance approval",
-    owner: "AI agent 19"
+    owner: "Queue 19"
   },
   {
     id: "AC-1214",
@@ -94,7 +94,7 @@ export const accounts: Account[] = [
     draft:
       "Thanks for the update. We can propose a 40/60 split if the first payment is scheduled this week. Please confirm the first date and preferred payment method.",
     nextStep: "Approve payment plan",
-    owner: "AI agent 07"
+    owner: "Queue 07"
   },
   {
     id: "AC-1250",
@@ -113,7 +113,7 @@ export const accounts: Account[] = [
     draft:
       "Hi Harborline team, just resurfacing invoice INV-1250 for $5,400. If payment has already been scheduled, thank you; otherwise the payment link is below.",
     nextStep: "Approve reminder",
-    owner: "AI agent 01"
+    owner: "Queue 01"
   }
 ];
 
@@ -122,7 +122,7 @@ export const initialAuditLog: AuditEntry[] = [
     time: "09:12",
     account: "AC-1088",
     action: "Dispute reason detected",
-    actor: "AI classifier",
+    actor: "Demo rules",
     outcome: "Routed to human review"
   },
   {
@@ -136,7 +136,7 @@ export const initialAuditLog: AuditEntry[] = [
     time: "09:26",
     account: "AC-1140",
     action: "Low-risk reminder prepared",
-    actor: "AI agent 02",
+    actor: "Queue 02",
     outcome: "Eligible for auto-send"
   }
 ];
@@ -145,6 +145,6 @@ export const guardrails: string[] = [
   "No legal escalation without human approval",
   "Disputes must be categorized before follow-up",
   "Tone stays respectful and under customer brand",
-  "Every AI recommendation creates an audit event",
+  "Every approval in this demo adds a line to the log",
   "No real customer data in this demo"
 ];
