@@ -60,7 +60,7 @@ The check command runs lint, type check, unit tests, production build and depend
 
 ## Docker
 
-> **Not working at the moment.** The `Dockerfile` copies a `public/` folder that is not in the repository, so the image does not build. The start command also listens only on `127.0.0.1` inside the container. Use `npm run dev` instead.
+> CI builds the image, starts it and checks that the page answers.
 
 ```bash
 docker build -t ai-collections-console .
