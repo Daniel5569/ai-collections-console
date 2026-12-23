@@ -4,9 +4,7 @@ Full technical text. The short version is in the [README](../README.md).
 
 [![CI](https://github.com/Daniel5569/ai-collections-console/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel5569/ai-collections-console/actions/workflows/ci.yml)
 
-![Screenshot of an earlier version](screenshot.png)
-
-The screenshot shows an earlier version, when title and labels still said "AI". Today they do not: no AI model is used.
+![Overdue accounts, prewritten suggested action and guardrails](screenshot.png)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=next.js&logoColor=white)

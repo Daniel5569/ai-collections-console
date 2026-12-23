@@ -2,6 +2,10 @@
 
 A screen for companies with unpaid invoices: it lists late customers by risk, suggests the next step for each, and waits for a person to approve it.
 
+![List of overdue accounts, a prewritten suggested action and the guardrails](docs/screenshot.png)
+
+*The opening screen with invented accounts. The suggested action and the draft are prewritten.*
+
 This is an interface demonstration with invented data. There is no online demo.
 
 ## How it works
