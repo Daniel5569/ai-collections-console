@@ -21,7 +21,6 @@ RUN addgroup --system --gid 1001 nodejs \
  && adduser  --system --uid 1001 nextjs
 
 COPY --from=deps    /app/node_modules ./node_modules
-COPY --from=builder /app/public       ./public
 COPY --from=builder /app/.next        ./.next
 COPY --from=builder /app/package.json ./
 
@@ -29,4 +28,5 @@ USER nextjs
 EXPOSE 3000
 ENV PORT=3000
 
-CMD ["npm", "start"]
+# Inside a container the app must listen on every address, not only 127.0.0.1
+CMD ["npx", "next", "start", "--hostname", "0.0.0.0"]
